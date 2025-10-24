@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+body { @apply bg-cegBg text-textPrimary font-poppins; }
+
+.btn-primary { 
+  @apply bg-ceg-gradient text-white rounded-ceg-button px-6 py-3 shadow-ceg-card font-semibold transition-all duration-200 hover:shadow-lg hover:scale-105;
+}
+
+.btn-secondary {
+  @apply bg-cegSecondary text-white rounded-ceg-button px-6 py-3 shadow-ceg-card font-semibold transition-all duration-200 hover:shadow-lg hover:scale-105;
+}
+
+.card { 
+  @apply bg-surface shadow-ceg-card rounded-card border border-gray-100; 
+}
+
+.ceg-gradient-bg {
+  @apply bg-ceg-gradient;
+}
+
+.ceg-text-gradient {
+  @apply bg-ceg-gradient bg-clip-text text-transparent;
+}
+
+.floating-button {
+  @apply fixed bottom-6 right-6 bg-ceg-gradient text-white rounded-full w-14 h-14 shadow-lg hover:shadow-xl transition-all duration-200 hover:scale-110 flex items-center justify-center text-2xl;
+}
+
+
